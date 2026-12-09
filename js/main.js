@@ -156,6 +156,7 @@
       body: JSON.stringify(payload)
     }).then(function (res) {
       if (!res.ok) throw new Error('Submit failed: ' + res.status);
+      window.location.href = '/damas-full-face-makeover/thankyou.html?name=' + encodeURIComponent(lead.full_name) + '&phone=' + encodeURIComponent(lead.mobile) + '&package=' + encodeURIComponent(lead.package) + '&department=' + encodeURIComponent(lead.department) + '&language=' + encodeURIComponent(lead.language);
       return res;
     });
   }

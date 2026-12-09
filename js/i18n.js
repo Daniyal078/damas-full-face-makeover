@@ -23,9 +23,9 @@ window.T = {
       cheeks: 'Cheek volume', smile: 'Smile lines', lips: 'Lips', jaw: 'Jawline', glow: 'Glow & texture'
     },
     layers: {
-      relax:   { name: 'Relax',   short: 'Anti-wrinkle', treat: 'Anti-wrinkle injections', text: 'Relaxes the muscles behind expression lines to smooth the forehead, frown lines and crow’s feet.', time: 'Lasts about 3–6 months' },
+      relax: { name: 'Relax', short: 'Anti-wrinkle', treat: 'Anti-wrinkle injections', text: 'Relaxes the muscles behind expression lines to smooth the forehead, frown lines and crow’s feet.', time: 'Lasts about 3–6 months' },
       restore: { name: 'Restore', short: 'Filler', treat: 'Dermal fillers', text: 'Hyaluronic acid restores lost volume and definition in the cheeks, lips, smile lines and jawline.', time: 'Lasts about 6–18 months' },
-      renew:   { name: 'Renew',   short: 'Rejuvenation', treat: 'Skin rejuvenation injections', text: 'Skin boosters hydrate deeply and support collagen for brighter, firmer, more even skin and fresher under-eyes.', time: 'About 3–6 months, often as a series' }
+      renew: { name: 'Renew', short: 'Rejuvenation', treat: 'Skin rejuvenation injections', text: 'Skin boosters hydrate deeply and support collagen for brighter, firmer, more even skin and fresher under-eyes.', time: 'About 3–6 months, often as a series' }
     },
     trust: { a: '20 years of experience', b: 'Dermatology specialist', c: 'Three treatments, one plan', d: 'Natural-looking approach', e: 'Instalments with Tabby, Tamara & ToothPay', f: 'Al Majaz, Sharjah Corniche' },
     pain: {
@@ -120,9 +120,9 @@ window.T = {
       cheeks: 'امتلاء الخدين', smile: 'خطوط الابتسامة', lips: 'الشفاه', jaw: 'خط الفك', glow: 'النضارة والملمس'
     },
     layers: {
-      relax:   { name: 'تنعيم', short: 'مضاد للتجاعيد', treat: 'حقن مضادة للتجاعيد', text: 'ترخي العضلات المسببة لخطوط التعبير لتنعيم الجبهة وخطوط العبوس والخطوط حول العينين.', time: 'تدوم نحو 3–6 أشهر' },
+      relax: { name: 'تنعيم', short: 'مضاد للتجاعيد', treat: 'حقن مضادة للتجاعيد', text: 'ترخي العضلات المسببة لخطوط التعبير لتنعيم الجبهة وخطوط العبوس والخطوط حول العينين.', time: 'تدوم نحو 3–6 أشهر' },
       restore: { name: 'امتلاء', short: 'فيلر', treat: 'الفيلر', text: 'يعيد حمض الهيالورونيك الامتلاء والتحديد إلى الخدين والشفاه وخطوط الابتسامة وخط الفك.', time: 'يدوم نحو 6–18 شهراً' },
-      renew:   { name: 'نضارة', short: 'حقن النضارة', treat: 'حقن تجديد البشرة', text: 'معززات البشرة ترطّب بعمق وتدعم الكولاجين لبشرة أكثر إشراقاً وتماسكاً وتجانساً، ومظهر أنضر تحت العين.', time: 'نحو 3–6 أشهر، وغالباً على عدة جلسات' }
+      renew: { name: 'نضارة', short: 'حقن النضارة', treat: 'حقن تجديد البشرة', text: 'معززات البشرة ترطّب بعمق وتدعم الكولاجين لبشرة أكثر إشراقاً وتماسكاً وتجانساً، ومظهر أنضر تحت العين.', time: 'نحو 3–6 أشهر، وغالباً على عدة جلسات' }
     },
     trust: { a: '20 عاماً من الخبرة', b: 'أخصائية أمراض جلدية', c: 'ثلاثة علاجات بخطة واحدة', d: 'نهج يحافظ على ملامحك الطبيعية', e: 'تقسيط عبر تابي وتمارا وتوث باي', f: 'المجاز، كورنيش الشارقة' },
     pain: {
