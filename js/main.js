@@ -148,7 +148,7 @@
     var payload = {
       name: lead.full_name,
       phone: national.replace(/^(\d{2})(\d{3})(\d{4})$/, '$1 $2 $3'),
-      service: 'Premium Hollywood Smile – AED 1,999'
+      service: 'Dermatology'
     };
     return fetch('https://damasmc.com/api/contact', {
       method: 'POST',
